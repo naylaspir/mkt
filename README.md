@@ -1,4 +1,4 @@
-# Nayla Achadinhos — versão final
+# Buosi Achadinhos — versão final
 
 Todos os arquivos deste projeto ficam na mesma pasta para facilitar o envio ao GitHub Pages.
 
@@ -6,7 +6,7 @@ Envie para a raiz do repositório:
 - index.html
 - style.css
 - script.js
-- logo-nayla-achadinhos.png
+- logo-Buosi-achadinhos.png
 - avatares.png
 - favicon.png
 - shopee.svg
