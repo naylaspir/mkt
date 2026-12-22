@@ -6,6 +6,7 @@ Pastas:
 - casa/index.html
 - pets/index.html
 - esporte/index.html
+- escolar/index.html
 
 Antes de publicar:
 Abra cada index.html e troque COLE_AQUI_O_LINK... pelo link do grupo de WhatsApp correspondente.
